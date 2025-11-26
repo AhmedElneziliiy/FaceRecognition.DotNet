@@ -1,0 +1,177 @@
+# ===================================
+# .NET / C# IGNORES
+# ===================================
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache/options directory
+.vs/
+.vscode/
+
+# MSTest test Results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# NuGet Packages
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+*.nuget.props
+*.nuget.targets
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+*.sln.iml
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# ===================================
+# PYTHON IGNORES (Exclude All Python)
+# ===================================
+
+# Python virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Python bytecode
+*.py[cod]
+*$py.class
+__pycache__/
+*.so
+
+# Python distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Python-specific files and folders
+*.py
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+.hypothesis/
+pytest.ini
+setup.py
+requirements.txt
+Pipfile
+Pipfile.lock
+poetry.lock
+pyproject.toml
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Python cache
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ===================================
+# ONNX MODELS (Large files - don't commit)
+# ===================================
+
+# ONNX model files (too large for Git)
+*.onnx
+*.caffemodel
+
+# Model directories
+models/
+Models/
+**/buffalo_l/
+**/opencv/
+
+# ===================================
+# GENERAL IGNORES
+# ===================================
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
+*.tmp
+*.log
+
+# IDE files
+*.code-workspace
+
+# Temporary files
+*.cache
+*.temp
+
+# Test images (optional - uncomment if you want to exclude)
+# test_images/
+# sample_photos/
+
+# User secrets
+appsettings.Development.json
+secrets.json
+*.pfx
+*.p12
+
+# ===================================
+# KEEP THESE FILES (Whitelist)
+# ===================================
+
+# Keep documentation
+!README.md
+!PACKAGE_DOCUMENTATION.md
+!NEW_METHODS_GUIDE.md
+!INTEGRATION.md
+!SETUP_GUIDE.md
+!*.md
+
+# Keep .NET project files
+!*.csproj
+!*.sln
+!*.cs
+!*.json
+
+# Keep configuration templates
+!appsettings.json
